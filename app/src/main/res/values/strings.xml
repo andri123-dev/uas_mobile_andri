@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Wisata Rokan Hilir</string>
+    <string name="lihat_detail">Lihat Detail</string>
+    <string name="foto_wisata">Foto Wisata</string>
+    <string name="menu_profile">Profil</string>
+    <string name="label_nama">Nama:</string>
+    <string name="nama_developer">Andri Saputra</string>
+    <string name="label_ttl">Tempat/Tanggal Lahir:</string>
+    <string name="ttl_developer">Bengkalis, 01 Januari 2006</string>
+    <string name="label_email">Email:</string>
+    <string name="email_developer">andrisaputra@gmail.com</string>
+    <string name="label_hp">Nomor HP:</string>
+    <string name="hp_developer">081234567890</string>
+    <string name="label_alamat">Alamat:</string>
+    <string name="alamat_developer">Desa Senggoro, Bengkalis</string>
+    <string name="label_kelas">Kelas:</string>
+    <string name="kelas_developer">4C</string>
+    <string name="label_prodi">Prodi:</string>
+    <string name="prodi_developer">Rekayasa Perangkat Lunak</string>
+    <string name="label_jurusan">Jurusan:</string>
+    <string name="jurusan_developer">Teknik Informatika</string>
+    <string name="rating_format">(%1$d ulasan)</string>
+</resources>
